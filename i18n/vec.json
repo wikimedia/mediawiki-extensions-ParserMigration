@@ -1,0 +1,43 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"parsermigration-desc": "Strumento par ła migrasion del parser",
+	"parsermigration-edit-subtitle": "co'l strumento de migrasion del parser",
+	"parsermigration-current": "Vecio",
+	"parsermigration-new": "Novo",
+	"parsermigration-pref-label": "Ativa el strumento de migrasion del parser",
+	"parsermigration-pref-help": "Sta opsion ła xonta ne ła bara łaterałe un łigamento par acédar a [https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:ParserMigration un strumento] par migrar el testo de łe pàjine a łe nove version del parser de MediaWiki.",
+	"parsermigration-toolbox-label": "Canbia co'l strumento de migrasion",
+	"parsermigration-parsoid-readviews-selector-label": "Dòpara el novo parser de wikitesto Parsoid:",
+	"parsermigration-parsoid-readviews-selector-help": "Co se dopara Parsoid, vien mostrà un łigamento ne ła bara łaterałe par poder doparar el parser presedente in cazo de problemi.",
+	"parsermigration-parsoid-readviews-always": "Senpre (ativasion vołontaria)",
+	"parsermigration-parsoid-readviews-default": "Drio ła configurasion de ła wiki (predefinìo)",
+	"parsermigration-parsoid-readviews-never": "Mai (dezativasion vołontaria)",
+	"parsermigration-use-legacy-parser-toolbox-label": "Pasa al parser presedente",
+	"parsermigration-use-parsoid-toolbox-label": "Pasa al novo parser (Parsoid)",
+	"parsermigration-report-bug-toolbox-label": "Segnała un eror de vizuałizasion",
+	"parsermigration-report-bug-toolbox-title": "Se te vedi erori de vizuałizasion,\ni podaria èsar causà da Parsoid",
+	"parsermigration-notice-title": "Funsion sperimentałe",
+	"parsermigration-notice-body": "Te si drio doparar el novo parser de wikitesto Parsoid par mostrar sta pàjina. [https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid/Parser_Unification/Migration Scopri de pì su sta funsion].",
+	"parsermigration-parsoid-chip-label": "Ełaborada co Parsoid",
+	"parsermigration-reportbug-dialog-cancel-button-label": "Anuła",
+	"parsermigration-reportbug-dialog-complete-message": "Ła to segnalasion ła xe stà pùblegada ne ła pàjina [$2 $1].",
+	"parsermigration-reportbug-dialog-complete-title": "Grasie",
+	"parsermigration-reportbug-dialog-desc": "Sta pàjina ła xe stà ełaborada co [[mw:Special:MyLanguage/Parsoid|Parsoid]], che'l podaria èsar ła cauza de calche eror de vizuałizasion",
+	"parsermigration-reportbug-dialog-destination": "Ła to segnalasion ła vegnarà xontada ne ła pàjina [$2 $1], insieme co'l to nome de utensa.",
+	"parsermigration-reportbug-dialog-done-button-label": "Fato",
+	"parsermigration-reportbug-dialog-error-label": "Inposìbiłe inviar ła to segnalasion.",
+	"parsermigration-reportbug-dialog-message-label": "Problema in: $1 (revision $2)",
+	"parsermigration-reportbug-dialog-placeholder": "Descrivi el problema de vizuałizasion che te vedi",
+	"parsermigration-reportbug-dialog-progress": "Invio de ła to segnalasion in corso",
+	"parsermigration-reportbug-dialog-retry-button-label": "Riprova",
+	"parsermigration-reportbug-dialog-submit-button-label": "Invia",
+	"parsermigration-reportbug-dialog-title": "Segnała un eror de vizuałizasion",
+	"parsermigration-feedback-error1": "Eror: rezultato de l'API mìa riconosùo",
+	"parsermigration-feedback-error4": "Eror: inposìbiłe publegar na segnalasion ne ła pàjina indicada",
+	"tag-parsermigration-visual-bug": "Segnalasion de eror de vizuałizasion",
+	"tag-parsermigration-visual-bug-description": "Na segnalasion de un eror de vizuałizasion creada doparando l'[[mw:Extension:ParserMigration|estension ParserMigration]]"
+}
