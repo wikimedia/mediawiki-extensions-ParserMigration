@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-parser-migration-summary": "Anałiza na pàjina co do configurasion difarenti del parser.",
+	"apihelp-parser-migration-param-title": "El tìtoło de ła pàjina da cargar e anałizar.",
+	"apihelp-parser-migration-param-config": "Ła configurasion del parser da doparar. Połe èsar \"old\", \"new\" o \"old|new\".",
+	"apihelp-parser-migration-param-redirect": "I rindirisamenti i vien seguìi par inpostasion predefinìa. Dòpara \"no\" par no seguirli.",
+	"apihelp-parser-migration-paramvalue-config-new": "Anałiza ła pàjina doparando ła configurasion \"new\"; Parsoid",
+	"apihelp-parser-migration-paramvalue-config-old": "Anałiza ła pàjina doparando ła configurasion \"old\"; el parser presedente de MediaWiki"
+}
