@@ -12,5 +12,12 @@
 	"parsermigration-new": "Новы",
 	"parsermigration-pref-label": "Уключыць інструмент пераезду на новы парсер",
 	"parsermigration-pref-help": "Гэта дадасць у бакавую панэль спасылку, якая прадастаўляе доступ да [https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:ParserMigration інструмента] для перадпрагляду тэксту старонкі праз новую версію парсера MediaWiki.",
-	"parsermigration-toolbox-label": "Правіць з дапамогай інструменту пераезду на новы парсер"
+	"parsermigration-toolbox-label": "Правіць з дапамогай інструменту пераезду на новы парсер",
+	"parsermigration-parsoid-readviews-selector-label": "Ужываць Parsoid — новы парсер вікітэксту:",
+	"parsermigration-parsoid-readviews-selector-help": "Пры ўжыванні Parsoid на бакавой панелі будзе паказана спасылкі, якая дазваляе ўжыць стары парсер пры ўзнікненні праблем.",
+	"parsermigration-parsoid-readviews-always": "Заўсёды (згода)",
+	"parsermigration-parsoid-readviews-default": "Згодна з канфігурацыяй вікі (па змоўчанні)",
+	"parsermigration-parsoid-readviews-never": "Ніколі (адмова)",
+	"parsermigration-use-legacy-parser-toolbox-label": "Пераключыцца на стары парсер",
+	"parsermigration-use-parsoid-toolbox-label": "Пераключыцца на новы парсер (Parsoid)"
 }

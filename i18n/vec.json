@@ -1,0 +1,24 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"parsermigration-desc": "Strumento par ła migrasion del parser",
+	"parsermigration-edit-subtitle": "co'l strumento de migrasion del parser",
+	"parsermigration-current": "Vecio",
+	"parsermigration-new": "Novo",
+	"parsermigration-pref-label": "Ativa el strumento de migrasion del parser",
+	"parsermigration-pref-help": "Sta opsion ła xonta ne ła bara łaterałe un łigamento par acédar a [https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:ParserMigration un strumento] par migrar el testo de łe pàjine a łe nove version del parser de MediaWiki.",
+	"parsermigration-toolbox-label": "Canbia co'l strumento de migrasion",
+	"parsermigration-parsoid-readviews-selector-label": "Dòpara el novo parser de wikitesto Parsoid:",
+	"parsermigration-parsoid-readviews-selector-help": "Co se dopara Parsoid, vien mostrà un łigamento ne ła bara łaterałe par poder doparar el parser presedente in cazo de problemi.",
+	"parsermigration-parsoid-readviews-always": "Senpre (ativasion vołontaria)",
+	"parsermigration-parsoid-readviews-default": "Drio ła configurasion de ła wiki (predefinìo)",
+	"parsermigration-parsoid-readviews-never": "Mai (dezativasion vołontaria)",
+	"parsermigration-use-legacy-parser-toolbox-label": "Pasa al parser presedente",
+	"parsermigration-use-parsoid-toolbox-label": "Pasa al novo parser (Parsoid)",
+	"parsermigration-notice-title": "Funsion sperimentałe",
+	"parsermigration-notice-body": "Te si drio doparar el novo parser de wikitesto Parsoid par mostrar sta pàjina. [https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid/Parser_Unification/Migration Scopri de pì su sta funsion].",
+	"parsermigration-parsoid-chip-label": "Ełaborada co Parsoid"
+}
