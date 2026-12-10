@@ -27,7 +27,7 @@
 	"parsermigration-reportbug-dialog-cancel-button-label": "Hủy bỏ",
 	"parsermigration-reportbug-dialog-complete-message": "Phản hồi của bạn đã được đăng trên trang [$2 $1].",
 	"parsermigration-reportbug-dialog-complete-title": "Cảm ơn!",
-	"parsermigration-reportbug-dialog-desc": "Trang này được hiển thị bằng [[mw:Special:MyLanguage/Parsoid|Parsoid]], đây có thể là lý do gây ra một số lỗi hiển thị",
+	"parsermigration-reportbug-dialog-desc": "Trang này được kết xuất bằng [[mw:Special:MyLanguage/Parsoid|Parsoid]], đây có thể là lý do gây ra một số lỗi hiển thị",
 	"parsermigration-reportbug-dialog-destination": "Phản hồi của bạn sẽ được đăng trên trang [$2 $1] cùng với tên người dùng của bạn.",
 	"parsermigration-reportbug-dialog-done-button-label": "Xong",
 	"parsermigration-reportbug-dialog-error-label": "Không thể gửi báo cáo của bạn.",
