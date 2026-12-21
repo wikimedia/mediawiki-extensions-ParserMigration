@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-parser-migration-summary": "صفحے کوں ݙو مختلف پارسر ترتیب نال پارس کرو۔",
+	"apihelp-parser-migration-param-title": "لوڈ کر تے پارس کرݨ آلے صفحے دا عنوان۔",
+	"apihelp-parser-migration-param-config": "ورتݨ آلی پارسر ترتیب۔ \"old\"، \"new\" یا \"old|new\" تھی سڳدی ہے۔",
+	"apihelp-parser-migration-param-redirect": "ری ڈائریکٹ طے شدہ طور تے پیروی کیتے ویندن۔ ری ڈائریکٹ دی پیروی کائنی کرݨ کیتے \"no\" ورتو۔",
+	"apihelp-parser-migration-paramvalue-config-new": "\"new\" ترتیب ورت تے صفحہ پارس کریندے؛ Parsoid",
+	"apihelp-parser-migration-paramvalue-config-old": "\"old\" ترتیب ورت تے صفحہ پارس کریندے؛ میڈیا وکی دا پرانا پارسر"
+}
