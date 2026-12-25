@@ -1,7 +1,9 @@
 {
 	"@metadata": {
 		"authors": [
+			"HungKhanh0106",
 			"Minh Nguyen",
+			"NguoiDungKhongDinhDanh",
 			"Nvdtn19"
 		]
 	},
@@ -17,7 +19,7 @@
 	"parsermigration-parsoid-readviews-always": "Luôn luôn (quyết định bật)",
 	"parsermigration-parsoid-readviews-default": "Tùy theo cấu hình wiki (mặc định)",
 	"parsermigration-parsoid-readviews-never": "Không bao giờ (quyết định tắt)",
-	"parsermigration-use-legacy-parser-toolbox-label": "Chuyển sang bộ phân tích cũ",
+	"parsermigration-use-legacy-parser-toolbox-label": "Chuyển sang parser cũ",
 	"parsermigration-use-parsoid-toolbox-label": "Chuyển sang bộ phân tích mới (Parsoid)",
 	"parsermigration-report-bug-toolbox-label": "Báo cáo lỗi hiển thị",
 	"parsermigration-report-bug-toolbox-title": "Nếu bạn thấy lỗi hiển thị, có thể là do Parsoid",
