@@ -1,0 +1,9 @@
+{
+	"@metadata": {
+		"authors": [
+			"Noooote"
+		]
+	},
+	"parsermigration-desc": "Herramienta de migracion del analaizador",
+	"parsermigration-use-legacy-parser-toolbox-label": "Cambia na daan analizador"
+}
